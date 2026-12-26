@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import Btn_dark from '../../../components/buttons/Btn_dark'
 import Btn_light from '../../../components/buttons/Btn_light'
+import AppLink from '../../../components/common/AppLink';
 
 export default function Hero_section() {
     let [hero_scale, setHeroScale] = useState(100);
@@ -24,8 +25,8 @@ export default function Hero_section() {
                      من یک برنامه نویس فول استک با سابقه بیش از دوسال ساکن قائمشهر در استان مازندران هستم. این وبسایت شخصی من برای نمایش نمونه کار ها و مهارت های من هست که با ری‌اکت برای فرانت و جنگو رست فریم‌ورک برای بک اند ساخته شده.
                 </p>
                 <div className='flex mt-2 gap-2 hero-btns'>
-                    <Btn_dark text={'مشاهده نمونه کارها'}></Btn_dark>
-                    <Btn_light text={'سفارش پروژه'}></Btn_light>
+                    <AppLink to={'/portfolios'}><Btn_light text={'مشاهده نمونه کارها'}></Btn_light></AppLink>
+                    <Btn_dark text={'سفارش پروژه'}></Btn_dark>
                 </div>
             </div>
             <div className='hero-picbox bg-neutral-900 rounded-3xl mt-[-300px]'>

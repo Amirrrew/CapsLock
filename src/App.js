@@ -9,6 +9,7 @@ import Message_toast from './components/toast/toast';
 import ToastHost from './components/toast/ToastHost';
 import { toast } from './utils/toast';
 import ScrollToTop from './utils/ScrollToTop';
+import ProgressBar from './components/common/progress_bar';
 
 
 function waitForImages() {
@@ -57,6 +58,7 @@ function App() {
       <Page_loading done={!loading} />
       <Navbar />
       <ScrollToTop />
+      <ProgressBar />
       <div className='base-layout'>{Router}</div>
     </>
   );

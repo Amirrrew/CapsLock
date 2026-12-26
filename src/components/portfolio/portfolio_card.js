@@ -1,7 +1,7 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
 import { FaGithub } from "react-icons/fa";
 import Btn_light from '../buttons/Btn_light';
+import AppLink from '../common/AppLink';
 
 let GithubRepo = ({url}) => {
     return (
@@ -19,7 +19,7 @@ export default function Portfolio_card({ id, title, title_fa, image, repo ,max_l
             {repo ? <GithubRepo url={repo} /> : null}
         </div>
 
-        <Link to={`/portfolios/${id}`} className='details'>
+        <AppLink to={`/portfolios/${id}`} className='details'>
             <div className='detail-det'>
                 <div className='detail-text'>
                     <p className='font-secondary detail-title'>{title}</p>
@@ -29,7 +29,7 @@ export default function Portfolio_card({ id, title, title_fa, image, repo ,max_l
                 <Btn_light icon={'fa fa-arrow-left --rotate-45'} />
             </span>
             </div>
-        </Link>
+        </AppLink>
     </div>
   )
 }
